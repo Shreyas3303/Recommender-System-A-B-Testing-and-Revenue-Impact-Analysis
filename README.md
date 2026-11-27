@@ -1,11 +1,5 @@
 # Recommender System A/B Testing & Revenue Impact Analysis
 
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-SASRec-EE4C2C?logo=pytorch&logoColor=white)
-![implicit](https://img.shields.io/badge/implicit-ALS-4B8BBE)
-![SciPy](https://img.shields.io/badge/SciPy-Wilcoxon-8CAAE6?logo=scipy&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-dashboard-FF4B4B?logo=streamlit&logoColor=white)
-
 An offline A/B testing framework for a grocery-reorder recommender. It compares three recommenders head to head on the same held-out users: a **popularity baseline**, **ALS matrix factorization** and a **SASRec transformer**. Every difference is checked with a **paired Wilcoxon signed-rank test**.
 
 <p align="center">
